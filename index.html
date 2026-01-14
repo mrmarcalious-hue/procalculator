@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professional Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>All In One Calculator</h1>
+
+<div class="tabs">
+    <button onclick="show('simple')">Simple</button>
+    <button onclick="show('scientific')">Scientific</button>
+    <button onclick="show('currency')">Currency</button>
+    <button onclick="show('history')">History</button>
+</div>
+
+<!-- SIMPLE -->
+<div id="simple" class="box">
+    <input id="display" disabled>
+    <div class="grid">
+        <button onclick="add('7')">7</button>
+        <button onclick="add('8')">8</button>
+        <button onclick="add('9')">9</button>
+        <button onclick="add('+')">+</button>
+
+        <button onclick="add('4')">4</button>
+        <button onclick="add('5')">5</button>
+        <button onclick="add('6')">6</button>
+        <button onclick="add('-')">-</button>
+
+        <button onclick="add('1')">1</button>
+        <button onclick="add('2')">2</button>
+        <button onclick="add('3')">3</button>
+        <button onclick="add('*')">×</button>
+
+        <button onclick="add('0')">0</button>
+        <button onclick="calc()">=</button>
+        <button onclick="clearAll()">C</button>
+        <button onclick="add('/')">÷</button>
+    </div>
+</div>
+
+<!-- SCIENTIFIC -->
+<div id="scientific" class="box hide">
+    <input id="sci" disabled>
+    <button onclick="sciCalc('sin')">sin</button>
+    <button onclick="sciCalc('cos')">cos</button>
+    <button onclick="sciCalc('sqrt')">√</button>
+</div>
+
+<!-- CURRENCY -->
+<div id="currency" class="box hide">
+    <input id="amount" placeholder="Amount">
+    <select id="from">
+        <option>USD</option>
+        <option>PKR</option>
+        <option>EUR</option>
+    </select>
+    <select id="to">
+        <option>PKR</option>
+        <option>USD</option>
+        <option>EUR</option>
+    </select>
+    <button onclick="convert()">Convert</button>
+    <p id="result"></p>
+</div>
+
+<!-- HISTORY -->
+<div id="history" class="box hide">
+    <h3>Calculation History</h3>
+    <ul id="historyList"></ul>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/scientific.js"></script>
+<script src="js/history.js"></script>
+<script src="js/currency.js"></script>
+</body>
+</html>
+
